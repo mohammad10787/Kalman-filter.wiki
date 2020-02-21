@@ -1,6 +1,7 @@
 Welcome to the Kalman-filter wiki!
-onsider a centralized agent that observes
-$y(1{:}t-1)$ to generate an estimate $\hat z^\cen(t)$ to minimize
+
+Consider a centralized agent that observes
+$$y(1{:}t-1)$$ to generate an estimate $\hat z^\cen(t)$ to minimize
 \begin{equation*} %\label{eq:cent-cost}
 	\EXP[(Lx(t) - \hat z^\cen(t))^\TRANS(Lx(t) - \hat z^\cen(t))].
 \end{equation*}
