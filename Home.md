@@ -1,5 +1,7 @@
 Welcome to the Kalman-filter wiki!
 
+## Centralized Kalman Filtering
+
 Consider a centralized agent that observes
 $$y(1{:}t-1)$$ to generate an estimate $\hat z^\cen(t)$ to minimize
 \begin{equation*} %\label{eq:cent-cost}
